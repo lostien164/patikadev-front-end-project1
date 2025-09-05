@@ -1,0 +1,10 @@
+-If you want to add the project to Github:
+  1-create a project
+  2-open terminal
+  3-run the project(
+    cd 1-project
+    git init
+    git add .
+    
+
+  )
